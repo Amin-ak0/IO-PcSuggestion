@@ -1,0 +1,6 @@
+@IO_PcSuggestion_HostAddress = http://localhost:5047
+
+GET {{IO_PcSuggestion_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
